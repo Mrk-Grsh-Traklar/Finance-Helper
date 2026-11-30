@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=My Product
+Comment=A Finance_Helper application
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/finance_helper.exe %u
+Terminal=false
+Type=Application
+Icon=finance_helper.exe
+Categories=Utility;
+StartupWMClass=finance_helper.exe
+
+ 
