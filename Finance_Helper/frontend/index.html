@@ -1,13 +1,249 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Helper</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
 <body>
     <div class="app">
         <aside class="sidebar">
-            <h2>Finance Helper</h2>
+            <div class="brand">
+                <div class="brand-icon">F</div>
+                <span>Finance<span class="brand-light">Helper</span></span>
+            </div>
+            <input id="amount" type="number" placeholder="Сумма пополнения">
+
+            <button id="add-button">Пополнить баланс</button>
+
+            <h2 id="balance">Баланс: 1000</h2>
+            <div class="menu-label">WORKSPACE</div>
+            <nav class="navigation">
+                <button class="nav-item active" data-page="Overview">
+                    <span class="nav-icon">◫</span> Overview
+                </button>
+                <button class="nav-item" data-page="Accounts">
+                    <span class="nav-icon">▣</span> Accounts
+                </button>
+                <button class="nav-item" data-page="Transactions">
+                    <span class="nav-icon">↔</span> Transactions
+                </button>
+                <button class="nav-item" data-page="Goals">
+                    <span class="nav-icon">◎</span> Financial goals
+                </button>
+                <button class="nav-item" data-page="Investments">
+                    <span class="nav-icon">⌁</span> Investments
+                </button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="profile">
+                    <div class="avatar">U</div>
+                    <div>
+                        <strong>Your profile</strong>
+                        <span>Personal account</span>
+                    </div>
+                    <span class="profile-dots">···</span>
+                </div>
+            </div>
         </aside>
 
-        <main class="content">
-            <h1>Dashboard</h1>
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <div class="eyebrow">PERSONAL FINANCE</div>
+                    <h1 id="page-title">Overview</h1>
+                </div>
+                <div class="topbar-right">
+                    <span class="live-status"><span></span> All systems normal</span>
+                    <button class="icon-button" title="Notifications">♧</button>
+                </div>
+            </header>
+
+            <section class="welcome-row">
+                <div>
+                    <h2>Welcome back <span class="wave">✦</span></h2>
+                    <p>Here’s what’s happening with your money.</p>
+                </div>
+                <button class="period-button">Last 30 days&nbsp;⌄</button>
+            </section>
+
+            <section class="stats-grid">
+                <article class="stat-card balance-card">
+                    <div class="card-top">
+                        <span>Total balance</span>
+                        <span class="card-symbol">◈</span>
+                    </div>
+                    <div class="stat-value">€24,580.00</div>
+                    <div class="stat-bottom">
+                        <span class="trend positive">↗ 12.8%</span>
+                        <span>vs. last month</span>
+                    </div>
+                    <div class="balance-decoration"></div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="card-top">
+                        <span>Total income</span>
+                        <span class="mini-icon income-icon">↙</span>
+                    </div>
+                    <div class="stat-value">€4,250.00</div>
+                    <div class="stat-bottom">
+                        <span class="trend positive">↗ 8.2%</span>
+                        <span>vs. last month</span>
+                    </div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="card-top">
+                        <span>Total expenses</span>
+                        <span class="mini-icon expense-icon">↗</span>
+                    </div>
+                    <div class="stat-value">€1,840.00</div>
+                    <div class="stat-bottom">
+                        <span class="trend negative">↗ 2.4%</span>
+                        <span>vs. last month</span>
+                    </div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="card-top">
+                        <span>Monthly savings</span>
+                        <span class="mini-icon savings-icon">✧</span>
+                    </div>
+                    <div class="stat-value">€2,410.00</div>
+                    <div class="stat-bottom">
+                        <span class="trend positive">↗ 18.6%</span>
+                        <span>vs. last month</span>
+                    </div>
+                </article>
+            </section>
+
+            <section class="dashboard-grid">
+                <article class="panel chart-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Balance overview</h3>
+                            <p>Your financial activity over time</p>
+                        </div>
+                        <button class="small-select">This year ⌄</button>
+                    </div>
+
+                    <div class="chart-summary">
+                        <strong>€24,580.00</strong>
+                        <span class="trend positive">↗ 12.8%</span>
+                    </div>
+
+                    <div class="chart">
+                        <div class="chart-y-labels">
+                            <span>30k</span><span>20k</span><span>10k</span><span>0</span>
+                        </div>
+                        <div class="chart-area">
+                            <div class="chart-grid-lines">
+                                <i></i><i></i><i></i><i></i>
+                            </div>
+                            <svg viewBox="0 0 700 210" preserveAspectRatio="none" class="chart-svg">
+                                <defs>
+                                    <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1">
+                                        <stop offset="0%" stop-color="#9474ff" stop-opacity=".30"/>
+                                        <stop offset="100%" stop-color="#9474ff" stop-opacity="0"/>
+                                    </linearGradient>
+                                </defs>
+                                <path class="chart-fill" d="M0 165 C45 150 55 155 95 130 S155 145 195 112 S255 125 295 90 S355 105 395 78 S455 95 495 60 S555 85 595 45 S655 60 700 20 L700 210 L0 210 Z"/>
+                                <path class="chart-line" d="M0 165 C45 150 55 155 95 130 S155 145 195 112 S255 125 295 90 S355 105 395 78 S455 95 495 60 S555 85 595 45 S655 60 700 20"/>
+                                <circle cx="700" cy="20" r="5" class="chart-point"/>
+                            </svg>
+                            <div class="chart-x-labels">
+                                <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="panel goals-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>Financial goals</h3>
+                            <p>Track your progress</p>
+                        </div>
+                        <button class="more-button">···</button>
+                    </div>
+
+                    <div class="goal-item">
+                        <div class="goal-heading">
+                            <div class="goal-icon purple">⌂</div>
+                            <div class="goal-name"><strong>New apartment</strong><span>€18,000 target</span></div>
+                            <strong class="goal-percent">68%</strong>
+                        </div>
+                        <div class="progress-track"><div class="progress-fill purple-fill" style="width:68%"></div></div>
+                        <div class="goal-foot"><span>€12,240 saved</span><span>€5,760 left</span></div>
+                    </div>
+
+                    <div class="goal-item">
+                        <div class="goal-heading">
+                            <div class="goal-icon blue">✈</div>
+                            <div class="goal-name"><strong>Travel fund</strong><span>€3,000 target</span></div>
+                            <strong class="goal-percent">42%</strong>
+                        </div>
+                        <div class="progress-track"><div class="progress-fill blue-fill" style="width:42%"></div></div>
+                        <div class="goal-foot"><span>€1,260 saved</span><span>€1,740 left</span></div>
+                    </div>
+
+                    <button class="view-goals">View all goals <span>→</span></button>
+                </article>
+            </section>
+
+            <section class="panel transactions-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h3>Recent transactions</h3>
+                        <p>Your latest financial activity</p>
+                    </div>
+                    <button class="view-all" data-page="Transactions">View all transactions →</button>
+                </div>
+
+                <div class="transaction-table">
+                    <div class="table-row table-header">
+                        <span>TRANSACTION</span>
+                        <span>CATEGORY</span>
+                        <span>DATE</span>
+                        <span>AMOUNT</span>
+                    </div>
+
+                    <div class="table-row">
+                        <div class="transaction-title"><div class="transaction-icon shopping">▤</div><div><strong>Grocery shopping</strong><span>Albert Heijn</span></div></div>
+                        <span class="category">Shopping</span>
+                        <span class="date">Today, 10:42</span>
+                        <strong class="amount expense">− €86.40</strong>
+                    </div>
+
+                    <div class="table-row">
+                        <div class="transaction-title"><div class="transaction-icon salary">↙</div><div><strong>Monthly salary</strong><span>Company Inc.</span></div></div>
+                        <span class="category">Income</span>
+                        <span class="date">Yesterday, 09:15</span>
+                        <strong class="amount income">+ €3,200.00</strong>
+                    </div>
+
+                    <div class="table-row">
+                        <div class="transaction-title"><div class="transaction-icon food">☕</div><div><strong>Coffee & lunch</strong><span>Local coffee shop</span></div></div>
+                        <span class="category">Food</span>
+                        <span class="date">Dec 1, 13:20</span>
+                        <strong class="amount expense">− €18.50</strong>
+                    </div>
+
+                    <div class="table-row">
+                        <div class="transaction-title"><div class="transaction-icon home">⌂</div><div><strong>Apartment rent</strong><span>Monthly payment</span></div></div>
+                        <span class="category">Housing</span>
+                        <span class="date">Dec 1, 08:00</span>
+                        <strong class="amount expense">− €950.00</strong>
+                    </div>
+                </div>
+            </section>
+            <footer class="footer">Finance Helper <span>·</span> Your money, made clearer.</footer>
         </main>
     </div>
 
     <script type="module" src="/src/main.js"></script>
 </body>
+</html>
