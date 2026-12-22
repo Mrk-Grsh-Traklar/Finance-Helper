@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
@@ -11,236 +11,279 @@
         <aside class="sidebar">
             <div class="brand">
                 <div class="brand-icon">F</div>
-                <span>Finance<span class="brand-light">Helper</span></span>
+                <div>
+                    <h1>Finance Helper</h1>
+                    <p>Личные финансы</p>
+                </div>
             </div>
-            <input id="amount" type="number" placeholder="Сумма пополнения">
 
-            <button id="add-button">Пополнить баланс</button>
+            <div class="nav-label">МЕНЮ</div>
 
-            <h2 id="balance">Баланс: 1000</h2>
-            <div class="menu-label">WORKSPACE</div>
             <nav class="navigation">
-                <button class="nav-item active" data-page="Overview">
-                    <span class="nav-icon">◫</span> Overview
+                <button class="nav-item active" data-page="home">
+                    <span class="nav-icon">⌂</span>
+                    Главная
                 </button>
-                <button class="nav-item" data-page="Accounts">
-                    <span class="nav-icon">▣</span> Accounts
+                <button class="nav-item" data-page="calculator">
+                    <span class="nav-icon">％</span>
+                    Калькулятор
                 </button>
-                <button class="nav-item" data-page="Transactions">
-                    <span class="nav-icon">↔</span> Transactions
-                </button>
-                <button class="nav-item" data-page="Goals">
-                    <span class="nav-icon">◎</span> Financial goals
-                </button>
-                <button class="nav-item" data-page="Investments">
-                    <span class="nav-icon">⌁</span> Investments
+                <button class="nav-item" data-page="profile">
+                    <span class="nav-icon">◉</span>
+                    Профиль
                 </button>
             </nav>
 
             <div class="sidebar-bottom">
-                <div class="profile">
-                    <div class="avatar">U</div>
-                    <div>
-                        <strong>Your profile</strong>
-                        <span>Personal account</span>
-                    </div>
-                    <span class="profile-dots">···</span>
+                <div class="sidebar-status">
+                    <span class="status-dot"></span>
+                    Личный счёт
                 </div>
+                <p>Finance Helper v1.0</p>
             </div>
         </aside>
 
         <main class="main-content">
             <header class="topbar">
                 <div>
-                    <div class="eyebrow">PERSONAL FINANCE</div>
-                    <h1 id="page-title">Overview</h1>
+                    <p class="topbar-caption">ВАШИ ФИНАНСЫ</p>
+                    <h2 id="page-title">Главная</h2>
                 </div>
-                <div class="topbar-right">
-                    <span class="live-status"><span></span> All systems normal</span>
-                    <button class="icon-button" title="Notifications">♧</button>
-                </div>
+                <div class="user-avatar" id="avatar">U</div>
             </header>
 
-            <section class="welcome-row">
-                <div>
-                    <h2>Welcome back <span class="wave">✦</span></h2>
-                    <p>Here’s what’s happening with your money.</p>
-                </div>
-                <button class="period-button">Last 30 days&nbsp;⌄</button>
-            </section>
-
-            <section class="stats-grid">
-                <article class="stat-card balance-card">
-                    <div class="card-top">
-                        <span>Total balance</span>
-                        <span class="card-symbol">◈</span>
-                    </div>
-                    <div class="stat-value">€24,580.00</div>
-                    <div class="stat-bottom">
-                        <span class="trend positive">↗ 12.8%</span>
-                        <span>vs. last month</span>
-                    </div>
-                    <div class="balance-decoration"></div>
-                </article>
-
-                <article class="stat-card">
-                    <div class="card-top">
-                        <span>Total income</span>
-                        <span class="mini-icon income-icon">↙</span>
-                    </div>
-                    <div class="stat-value">€4,250.00</div>
-                    <div class="stat-bottom">
-                        <span class="trend positive">↗ 8.2%</span>
-                        <span>vs. last month</span>
-                    </div>
-                </article>
-
-                <article class="stat-card">
-                    <div class="card-top">
-                        <span>Total expenses</span>
-                        <span class="mini-icon expense-icon">↗</span>
-                    </div>
-                    <div class="stat-value">€1,840.00</div>
-                    <div class="stat-bottom">
-                        <span class="trend negative">↗ 2.4%</span>
-                        <span>vs. last month</span>
-                    </div>
-                </article>
-
-                <article class="stat-card">
-                    <div class="card-top">
-                        <span>Monthly savings</span>
-                        <span class="mini-icon savings-icon">✧</span>
-                    </div>
-                    <div class="stat-value">€2,410.00</div>
-                    <div class="stat-bottom">
-                        <span class="trend positive">↗ 18.6%</span>
-                        <span>vs. last month</span>
-                    </div>
-                </article>
-            </section>
-
-            <section class="dashboard-grid">
-                <article class="panel chart-panel">
-                    <div class="panel-heading">
-                        <div>
-                            <h3>Balance overview</h3>
-                            <p>Your financial activity over time</p>
-                        </div>
-                        <button class="small-select">This year ⌄</button>
-                    </div>
-
-                    <div class="chart-summary">
-                        <strong>€24,580.00</strong>
-                        <span class="trend positive">↗ 12.8%</span>
-                    </div>
-
-                    <div class="chart">
-                        <div class="chart-y-labels">
-                            <span>30k</span><span>20k</span><span>10k</span><span>0</span>
-                        </div>
-                        <div class="chart-area">
-                            <div class="chart-grid-lines">
-                                <i></i><i></i><i></i><i></i>
-                            </div>
-                            <svg viewBox="0 0 700 210" preserveAspectRatio="none" class="chart-svg">
-                                <defs>
-                                    <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1">
-                                        <stop offset="0%" stop-color="#9474ff" stop-opacity=".30"/>
-                                        <stop offset="100%" stop-color="#9474ff" stop-opacity="0"/>
-                                    </linearGradient>
-                                </defs>
-                                <path class="chart-fill" d="M0 165 C45 150 55 155 95 130 S155 145 195 112 S255 125 295 90 S355 105 395 78 S455 95 495 60 S555 85 595 45 S655 60 700 20 L700 210 L0 210 Z"/>
-                                <path class="chart-line" d="M0 165 C45 150 55 155 95 130 S155 145 195 112 S255 125 295 90 S355 105 395 78 S455 95 495 60 S555 85 595 45 S655 60 700 20"/>
-                                <circle cx="700" cy="20" r="5" class="chart-point"/>
-                            </svg>
-                            <div class="chart-x-labels">
-                                <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="panel goals-panel">
-                    <div class="panel-heading">
-                        <div>
-                            <h3>Financial goals</h3>
-                            <p>Track your progress</p>
-                        </div>
-                        <button class="more-button">···</button>
-                    </div>
-
-                    <div class="goal-item">
-                        <div class="goal-heading">
-                            <div class="goal-icon purple">⌂</div>
-                            <div class="goal-name"><strong>New apartment</strong><span>€18,000 target</span></div>
-                            <strong class="goal-percent">68%</strong>
-                        </div>
-                        <div class="progress-track"><div class="progress-fill purple-fill" style="width:68%"></div></div>
-                        <div class="goal-foot"><span>€12,240 saved</span><span>€5,760 left</span></div>
-                    </div>
-
-                    <div class="goal-item">
-                        <div class="goal-heading">
-                            <div class="goal-icon blue">✈</div>
-                            <div class="goal-name"><strong>Travel fund</strong><span>€3,000 target</span></div>
-                            <strong class="goal-percent">42%</strong>
-                        </div>
-                        <div class="progress-track"><div class="progress-fill blue-fill" style="width:42%"></div></div>
-                        <div class="goal-foot"><span>€1,260 saved</span><span>€1,740 left</span></div>
-                    </div>
-
-                    <button class="view-goals">View all goals <span>→</span></button>
-                </article>
-            </section>
-
-            <section class="panel transactions-panel">
-                <div class="panel-heading">
+            <!-- ГЛАВНАЯ -->
+            <section class="page active" id="page-home">
+                <div class="welcome">
                     <div>
-                        <h3>Recent transactions</h3>
-                        <p>Your latest financial activity</p>
+                        <p class="muted">
+                            Добро пожаловать, <span id="welcome-name">Пользователь</span>
+                        </p>
+                        <h2>Ваши деньги под контролем.</h2>
                     </div>
-                    <button class="view-all" data-page="Transactions">View all transactions →</button>
+                    <span class="welcome-symbol">✦</span>
                 </div>
 
-                <div class="transaction-table">
-                    <div class="table-row table-header">
-                        <span>TRANSACTION</span>
-                        <span>CATEGORY</span>
-                        <span>DATE</span>
-                        <span>AMOUNT</span>
+                <div class="dashboard-grid">
+                    <section class="balance-card">
+                        <div class="card-top">
+                            <span>ОБЩИЙ БАЛАНС</span>
+                            <span class="balance-symbol">€</span>
+                        </div>
+
+                        <h2 id="balance">0.00 €</h2>
+                        <p>Текущий остаток на вашем счёте</p>
+
+                        <div class="balance-bottom">
+                            <span>Годовая ставка</span>
+                            <strong id="home-rate">8%</strong>
+                        </div>
+                    </section>
+
+                    <section class="info-card">
+                        <div class="info-icon">↗</div>
+                        <p>Потенциальный рост</p>
+                        <h3 id="home-growth">—</h3>
+                        <span>За 1 год без дополнительных вложений</span>
+
+                        <button class="text-button" data-open-page="calculator">
+                            Открыть калькулятор →
+                        </button>
+                    </section>
+                </div>
+
+                <!-- УПРАВЛЕНИЕ СЧЁТОМ -->
+                <section class="content-card deposit-card">
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">УПРАВЛЕНИЕ СЧЁТОМ</p>
+                            <h3>Операции со счётом</h3>
+                            <p class="muted">Пополняйте счёт или снимайте деньги</p>
+                        </div>
+                        <div class="section-icon">€</div>
                     </div>
 
-                    <div class="table-row">
-                        <div class="transaction-title"><div class="transaction-icon shopping">▤</div><div><strong>Grocery shopping</strong><span>Albert Heijn</span></div></div>
-                        <span class="category">Shopping</span>
-                        <span class="date">Today, 10:42</span>
-                        <strong class="amount expense">− €86.40</strong>
+                    <div class="operation-tabs">
+                        <button class="operation-tab active" data-operation="deposit">
+                            <span>＋</span> Пополнение
+                        </button>
+                        <button class="operation-tab" data-operation="withdraw">
+                            <span>−</span> Снятие
+                        </button>
                     </div>
 
-                    <div class="table-row">
-                        <div class="transaction-title"><div class="transaction-icon salary">↙</div><div><strong>Monthly salary</strong><span>Company Inc.</span></div></div>
-                        <span class="category">Income</span>
-                        <span class="date">Yesterday, 09:15</span>
-                        <strong class="amount income">+ €3,200.00</strong>
+                    <label for="amount" id="amount-label">Сумма пополнения (€)</label>
+
+                    <div class="amount-input">
+                        <input
+                            id="amount"
+                            type="number"
+                            min="0.01"
+                            step="0.01"
+                            placeholder="Например, 100"
+                        >
+                        <span>EUR</span>
                     </div>
 
-                    <div class="table-row">
-                        <div class="transaction-title"><div class="transaction-icon food">☕</div><div><strong>Coffee & lunch</strong><span>Local coffee shop</span></div></div>
-                        <span class="category">Food</span>
-                        <span class="date">Dec 1, 13:20</span>
-                        <strong class="amount expense">− €18.50</strong>
+                    <button class="primary-button" id="add-button">
+                        <span id="operation-button-text">Пополнить баланс</span>
+                        <span>→</span>
+                    </button>
+
+                    <p id="message" class="message"></p>
+                </section>
+
+                <!-- ИСТОРИЯ -->
+                <section class="content-card history-card">
+                    <div class="history-heading">
+                        <div>
+                            <p class="eyebrow">АКТИВНОСТЬ</p>
+                            <h3>История операций</h3>
+                        </div>
+                        <span class="history-count" id="history-count">0 операций</span>
                     </div>
 
-                    <div class="table-row">
-                        <div class="transaction-title"><div class="transaction-icon home">⌂</div><div><strong>Apartment rent</strong><span>Monthly payment</span></div></div>
-                        <span class="category">Housing</span>
-                        <span class="date">Dec 1, 08:00</span>
-                        <strong class="amount expense">− €950.00</strong>
+                    <div id="transaction-list" class="transaction-list">
+                        <div class="empty-history">
+                            <span>↗</span>
+                            <p>Пока операций нет</p>
+                            <small>Ваши пополнения и снятия появятся здесь</small>
+                        </div>
                     </div>
+                </section>
+
+                <div class="bottom-note">
+                    <span>✦</span>
+                    Начните управлять деньгами осознанно.
                 </div>
             </section>
-            <footer class="footer">Finance Helper <span>·</span> Your money, made clearer.</footer>
+
+            <!-- КАЛЬКУЛЯТОР -->
+            <section class="page" id="page-calculator">
+                <div class="page-intro">
+                    <p class="eyebrow">ИНВЕСТИЦИОННЫЙ ПРОГНОЗ</p>
+                    <h2>Сила сложного процента</h2>
+                    <p class="muted">
+                        Посмотрите, как может измениться ваш капитал со временем.
+                    </p>
+                </div>
+
+                <div class="calculator-layout">
+                    <section class="content-card calculator-settings">
+                        <h3>Параметры расчёта</h3>
+
+                        <label for="calc-principal">Начальный капитал (€)</label>
+                        <input class="field" id="calc-principal" type="number" min="0" step="0.01">
+
+                        <label for="calc-rate">Годовая процентная ставка (%)</label>
+                        <input class="field" id="calc-rate" type="number" min="0" max="1000" step="0.1">
+
+                        <label for="calc-monthly">Ежемесячное пополнение (€)</label>
+                        <input class="field" id="calc-monthly" type="number" min="0" step="0.01" value="0">
+
+                        <label for="calc-frequency">Начисление процентов</label>
+                        <select class="field" id="calc-frequency">
+                            <option value="12">Ежемесячно</option>
+                            <option value="4">Ежеквартально</option>
+                            <option value="1">Ежегодно</option>
+                        </select>
+
+                        <button class="primary-button" id="calculate-button">
+                            Рассчитать прогноз <span>→</span>
+                        </button>
+
+                        <p class="hint">
+                            Изменения здесь не влияют на реальный баланс и ставку в профиле.
+                        </p>
+                    </section>
+
+                    <section class="content-card forecast-card">
+                        <div class="forecast-heading">
+                            <div>
+                                <p class="eyebrow">ВАШ ПРОГНОЗ</p>
+                                <h3>Будущая стоимость капитала</h3>
+                            </div>
+                            <span class="forecast-icon">↗</span>
+                        </div>
+
+                        <div class="forecast-result">
+                            <p>Через 1 месяц</p>
+                            <h2 id="forecast-month">0,00 €</h2>
+                        </div>
+
+                        <div class="forecast-row">
+                            <div>
+                                <span>Через 1 год</span>
+                                <strong id="forecast-year">0,00 €</strong>
+                            </div>
+                            <div>
+                                <span>Через 3 года</span>
+                                <strong id="forecast-three">0,00 €</strong>
+                            </div>
+                        </div>
+
+                        <div class="forecast-divider"></div>
+
+                        <div class="forecast-details">
+                            <div>
+                                <span>Внесено собственных средств</span>
+                                <strong id="forecast-invested">0,00 €</strong>
+                            </div>
+                            <div>
+                                <span>Доход от процентов</span>
+                                <strong class="green-text" id="forecast-profit">0,00 €</strong>
+                            </div>
+                        </div>
+
+                        <p class="hint">
+                            Это математическая оценка при неизменной ставке.
+                            Она не гарантирует фактическую доходность.
+                        </p>
+                    </section>
+                </div>
+            </section>
+
+            <!-- ПРОФИЛЬ -->
+            <section class="page" id="page-profile">
+                <div class="page-intro">
+                    <p class="eyebrow">ВАШ АККАУНТ</p>
+                    <h2>Профиль и настройки</h2>
+                    <p class="muted">
+                        Настройте параметры своего финансового помощника.
+                    </p>
+                </div>
+
+                <section class="content-card profile-card">
+                    <div class="profile-heading">
+                        <div class="large-avatar" id="profile-avatar">U</div>
+                        <div>
+                            <h3 id="profile-heading-name">Пользователь</h3>
+                            <p class="muted">Личный профиль</p>
+                        </div>
+                    </div>
+
+                    <div class="profile-divider"></div>
+
+                    <label for="profile-name">Имя пользователя</label>
+                    <input class="field" id="profile-name" type="text" placeholder="Ваше имя">
+
+                    <label for="profile-rate">Основная годовая ставка (%)</label>
+                    <input class="field" id="profile-rate" type="number" min="0" max="1000" step="0.1" placeholder="8">
+
+                    <label for="profile-frequency">Период начисления</label>
+                    <select class="field" id="profile-frequency">
+                        <option value="12">Ежемесячно</option>
+                        <option value="4">Ежеквартально</option>
+                        <option value="1">Ежегодно</option>
+                    </select>
+
+                    <button class="primary-button" id="save-profile">
+                        Сохранить настройки <span>✓</span>
+                    </button>
+
+                    <p id="profile-message" class="message"></p>
+                </section>
+            </section>
         </main>
     </div>
 
